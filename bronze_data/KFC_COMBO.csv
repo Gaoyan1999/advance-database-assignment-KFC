@@ -1,0 +1,6 @@
+combo_id,combo_name,combo_price,combo_items
+cmb-001,Zinger Combo,13.95,"[{""product_id"": ""prd-001"", ""quantity"": 1}, {""product_id"": ""prd-009"", ""quantity"": 1}, {""product_id"": ""prd-014"", ""quantity"": 1}]"
+cmb-002,Family Feast,32.95,"[{""product_id"": ""prd-006"", ""quantity"": 1}, {""product_id"": ""prd-010"", ""quantity"": 2}, {""product_id"": ""prd-011"", ""quantity"": 1}]"
+cmb-003,Chicken Feast Combo,18.99,"[{""product_id"": ""prd-004"", ""quantity"": 1}, {""product_id"": ""prd-009"", ""quantity"": 1}, {""product_id"": ""prd-014"", ""quantity"": 1}]"
+cmb-004,Hot Wings Meal,11.95,"[{""product_id"": ""prd-007"", ""quantity"": 1}, {""product_id"": ""prd-009"", ""quantity"": 1}, {""product_id"": ""prd-015"", ""quantity"": 1}]"
+cmb-005,Popcorn Box,10.5,"[{""product_id"": ""prd-008"", ""quantity"": 1}, {""product_id"": ""prd-009"", ""quantity"": 1}, {""product_id"": ""prd-016"", ""quantity"": 1}]"

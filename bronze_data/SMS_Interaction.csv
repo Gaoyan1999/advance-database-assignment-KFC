@@ -1,0 +1,501 @@
+id,customer_id,sent_time,message,event_action
+sms_001,1208,2024-03-02 22:55:27.925558,🔥 Hot deal: Zinger Burger $7.95,
+sms_002,1235,2024-02-06 13:00:34.435134,🔥 Hot deal: Zinger Burger $7.95,
+sms_003,1003,2024-05-07 06:19:03.792290,Flash sale! 25% off all combos today,
+sms_004,1152,2024-03-22 06:50:57.112286,Flash sale! 25% off all combos today,purchase
+sms_005,1294,2024-06-02 06:10:26.458684,Your loyalty reward: Free fries with any order,purchase
+sms_006,1174,2024-01-25 05:00:48.062415,Your loyalty reward: Free fries with any order,purchase
+sms_007,1021,2024-12-19 14:04:41.928037,Get 20% off your next meal!,click
+sms_008,1158,2024-06-18 12:26:09.171407,🔥 Hot deal: Zinger Burger $7.95,click
+sms_009,1229,2024-05-31 12:04:23.331014,Flash sale! 25% off all combos today,click
+sms_010,1029,2024-11-23 19:44:10.255476,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_011,1299,2024-06-09 18:02:33.628172,Flash sale! 25% off all combos today,purchase
+sms_012,1101,2024-11-08 18:34:52.636853,Your loyalty reward: Free fries with any order,click
+sms_013,1045,2024-10-22 10:33:50.594735,Your loyalty reward: Free fries with any order,
+sms_014,1100,2024-01-01 06:19:17.270197,Get 20% off your next meal!,purchase
+sms_015,1185,2024-06-22 19:53:34.058466,Your loyalty reward: Free fries with any order,click
+sms_016,1190,2024-11-24 08:02:57.005122,Get 20% off your next meal!,click
+sms_017,1146,2024-04-03 18:06:28.067446,Flash sale! 25% off all combos today,click
+sms_018,1229,2024-04-27 20:23:51.988634,Get 20% off your next meal!,
+sms_019,1111,2024-07-16 02:16:41.384564,Your loyalty reward: Free fries with any order,
+sms_020,1213,2024-12-15 06:29:27.264584,Flash sale! 25% off all combos today,
+sms_021,1084,2024-08-31 23:27:49.990403,Your loyalty reward: Free fries with any order,
+sms_022,1213,2024-02-05 04:26:56.476002,Get 20% off your next meal!,click
+sms_023,1074,2024-06-28 20:56:34.697896,Your loyalty reward: Free fries with any order,click
+sms_024,1269,2024-10-30 08:20:33.866123,Get 20% off your next meal!,
+sms_025,1193,2024-07-27 12:03:29.897003,Your loyalty reward: Free fries with any order,click
+sms_026,1140,2024-02-15 22:17:48.748315,Your loyalty reward: Free fries with any order,click
+sms_027,1291,2024-07-06 21:04:12.393323,🔥 Hot deal: Zinger Burger $7.95,
+sms_028,1103,2024-10-20 23:43:11.765315,Your loyalty reward: Free fries with any order,click
+sms_029,1149,2024-02-22 01:08:12.673083,Get 20% off your next meal!,purchase
+sms_030,1155,2024-08-28 14:40:44.353079,Flash sale! 25% off all combos today,
+sms_031,1253,2024-09-28 06:18:09.657882,Your loyalty reward: Free fries with any order,purchase
+sms_032,1115,2024-09-18 19:16:05.780683,Get 20% off your next meal!,click
+sms_033,1079,2024-04-13 00:56:45.815186,Your loyalty reward: Free fries with any order,click
+sms_034,1064,2024-08-12 11:31:38.970342,Flash sale! 25% off all combos today,purchase
+sms_035,1214,2024-04-01 04:03:44.045931,🔥 Hot deal: Zinger Burger $7.95,click
+sms_036,1015,2024-04-01 11:52:31.278484,Flash sale! 25% off all combos today,click
+sms_037,1253,2024-09-23 11:03:54.700157,Get 20% off your next meal!,
+sms_038,1186,2024-04-19 21:42:26.513453,Your loyalty reward: Free fries with any order,purchase
+sms_039,1133,2024-09-16 07:38:01.348260,Your loyalty reward: Free fries with any order,purchase
+sms_040,1062,2024-06-17 16:25:36.007515,Get 20% off your next meal!,click
+sms_041,1133,2024-08-03 15:16:24.971375,Get 20% off your next meal!,click
+sms_042,1075,2024-07-07 16:04:55.846366,🔥 Hot deal: Zinger Burger $7.95,click
+sms_043,1183,2024-12-26 11:45:07.380264,Flash sale! 25% off all combos today,click
+sms_044,1185,2024-04-07 08:31:07.151374,Flash sale! 25% off all combos today,click
+sms_045,1025,2024-11-24 07:54:05.340990,Get 20% off your next meal!,click
+sms_046,1264,2024-04-29 16:47:22.414165,🔥 Hot deal: Zinger Burger $7.95,click
+sms_047,1049,2024-05-16 18:59:28.744973,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_048,1279,2024-02-23 00:08:09.432852,Flash sale! 25% off all combos today,click
+sms_049,1155,2024-09-25 18:57:16.064976,Flash sale! 25% off all combos today,click
+sms_050,1050,2024-11-06 12:33:22.173645,Flash sale! 25% off all combos today,purchase
+sms_051,1074,2024-09-29 23:55:07.885999,Flash sale! 25% off all combos today,click
+sms_052,1191,2024-10-18 21:59:50.437519,Your loyalty reward: Free fries with any order,
+sms_053,1175,2024-08-18 15:16:14.747496,🔥 Hot deal: Zinger Burger $7.95,
+sms_054,1053,2024-10-16 21:08:48.987343,🔥 Hot deal: Zinger Burger $7.95,click
+sms_055,1097,2024-12-23 12:41:17.599271,Get 20% off your next meal!,
+sms_056,1214,2024-01-06 05:27:30.096388,Get 20% off your next meal!,purchase
+sms_057,1060,2024-08-19 15:21:52.195306,Get 20% off your next meal!,
+sms_058,1246,2024-10-31 21:55:15.056550,Flash sale! 25% off all combos today,click
+sms_059,1072,2024-03-27 19:23:05.712704,Flash sale! 25% off all combos today,
+sms_060,1089,2024-05-24 19:38:56.743320,Get 20% off your next meal!,
+sms_061,1061,2024-01-05 06:36:05.736673,🔥 Hot deal: Zinger Burger $7.95,click
+sms_062,1117,2024-06-24 11:36:03.704498,🔥 Hot deal: Zinger Burger $7.95,click
+sms_063,1067,2024-11-09 01:16:50.669998,Your loyalty reward: Free fries with any order,
+sms_064,1058,2024-03-09 12:40:29.300188,Your loyalty reward: Free fries with any order,click
+sms_065,1221,2024-11-13 09:02:46.921936,Get 20% off your next meal!,click
+sms_066,1017,2024-12-20 08:01:50.934670,Get 20% off your next meal!,
+sms_067,1241,2024-05-28 01:33:14.585478,Flash sale! 25% off all combos today,click
+sms_068,1023,2024-12-28 08:02:28.814159,Get 20% off your next meal!,click
+sms_069,1050,2024-06-14 09:58:33.201643,🔥 Hot deal: Zinger Burger $7.95,
+sms_070,1103,2024-04-05 22:10:07.093493,Flash sale! 25% off all combos today,click
+sms_071,1015,2024-06-09 13:11:59.480255,Flash sale! 25% off all combos today,click
+sms_072,1297,2024-09-28 21:51:12.100462,🔥 Hot deal: Zinger Burger $7.95,click
+sms_073,1257,2024-08-27 05:50:02.484195,🔥 Hot deal: Zinger Burger $7.95,
+sms_074,1259,2024-07-06 18:56:25.315916,Get 20% off your next meal!,purchase
+sms_075,1297,2024-05-03 03:11:20.360404,🔥 Hot deal: Zinger Burger $7.95,
+sms_076,1099,2024-12-29 18:58:00.401655,🔥 Hot deal: Zinger Burger $7.95,
+sms_077,1276,2024-03-09 00:09:28.529077,Get 20% off your next meal!,click
+sms_078,1110,2024-05-04 11:00:39.714214,Your loyalty reward: Free fries with any order,
+sms_079,1188,2024-11-14 06:28:00.977008,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_080,1226,2024-10-08 18:47:17.659989,Get 20% off your next meal!,purchase
+sms_081,1093,2024-06-15 13:19:41.585868,Your loyalty reward: Free fries with any order,
+sms_082,1218,2024-02-05 05:22:11.592638,🔥 Hot deal: Zinger Burger $7.95,click
+sms_083,1209,2024-11-08 12:26:16.823452,Flash sale! 25% off all combos today,click
+sms_084,1064,2024-10-05 14:14:21.401593,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_085,1254,2024-04-05 22:40:58.476759,Flash sale! 25% off all combos today,
+sms_086,1286,2024-10-12 09:55:09.822565,Get 20% off your next meal!,
+sms_087,1168,2024-06-04 16:16:01.857815,Your loyalty reward: Free fries with any order,purchase
+sms_088,1146,2024-01-10 06:37:35.581013,Flash sale! 25% off all combos today,purchase
+sms_089,1228,2024-07-17 07:28:21.256346,Your loyalty reward: Free fries with any order,click
+sms_090,1149,2024-02-04 12:33:05.902341,Your loyalty reward: Free fries with any order,
+sms_091,1097,2024-12-21 21:46:11.525479,Your loyalty reward: Free fries with any order,
+sms_092,1189,2024-10-29 23:28:58.371998,Your loyalty reward: Free fries with any order,click
+sms_093,1054,2024-02-13 21:37:58.939911,Get 20% off your next meal!,click
+sms_094,1062,2024-09-17 03:12:40.713274,Your loyalty reward: Free fries with any order,click
+sms_095,1053,2024-02-16 02:22:53.263179,🔥 Hot deal: Zinger Burger $7.95,
+sms_096,1034,2024-05-06 21:11:18.177495,🔥 Hot deal: Zinger Burger $7.95,click
+sms_097,1174,2024-06-14 04:28:04.286413,Your loyalty reward: Free fries with any order,click
+sms_098,1063,2024-07-20 22:53:42.766790,Your loyalty reward: Free fries with any order,click
+sms_099,1256,2024-12-08 22:26:45.506125,Flash sale! 25% off all combos today,click
+sms_100,1205,2024-12-18 16:43:21.909112,Your loyalty reward: Free fries with any order,click
+sms_101,1249,2024-12-20 15:54:53.093206,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_102,1233,2024-03-07 15:41:03.933276,Flash sale! 25% off all combos today,click
+sms_103,1251,2024-10-26 07:25:59.513069,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_104,1016,2024-11-19 06:04:07.123806,Get 20% off your next meal!,click
+sms_105,1035,2024-07-05 11:31:28.066662,Get 20% off your next meal!,purchase
+sms_106,1092,2024-02-21 17:21:56.890343,Flash sale! 25% off all combos today,click
+sms_107,1079,2024-09-05 09:49:53.225513,Get 20% off your next meal!,click
+sms_108,1040,2024-10-10 04:59:00.683765,Your loyalty reward: Free fries with any order,purchase
+sms_109,1239,2024-03-13 12:24:41.675453,Your loyalty reward: Free fries with any order,click
+sms_110,1252,2024-09-28 18:39:33.101712,Flash sale! 25% off all combos today,purchase
+sms_111,1277,2024-07-10 20:02:03.380333,Get 20% off your next meal!,purchase
+sms_112,1221,2024-10-11 16:15:15.090148,Get 20% off your next meal!,
+sms_113,1197,2024-07-24 10:51:18.398456,Your loyalty reward: Free fries with any order,purchase
+sms_114,1227,2024-07-12 15:43:08.740023,Get 20% off your next meal!,purchase
+sms_115,1091,2024-01-18 03:40:41.291989,Flash sale! 25% off all combos today,purchase
+sms_116,1085,2024-07-13 14:26:55.692353,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_117,1160,2024-07-15 21:38:42.375079,Your loyalty reward: Free fries with any order,
+sms_118,1057,2024-09-10 04:45:57.560022,Your loyalty reward: Free fries with any order,purchase
+sms_119,1284,2024-12-29 23:15:06.009715,Your loyalty reward: Free fries with any order,purchase
+sms_120,1244,2024-03-01 20:45:37.311254,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_121,1260,2024-02-27 22:38:53.604380,Flash sale! 25% off all combos today,click
+sms_122,1254,2024-09-05 08:16:36.664103,Your loyalty reward: Free fries with any order,purchase
+sms_123,1181,2024-08-19 17:47:17.866954,Flash sale! 25% off all combos today,
+sms_124,1165,2024-11-09 12:19:17.528310,Get 20% off your next meal!,click
+sms_125,1066,2024-03-23 14:00:56.343844,Flash sale! 25% off all combos today,
+sms_126,1299,2024-12-05 16:29:02.964962,Flash sale! 25% off all combos today,click
+sms_127,1195,2024-09-18 08:54:46.963355,Flash sale! 25% off all combos today,click
+sms_128,1183,2024-07-16 09:35:48.928936,Get 20% off your next meal!,click
+sms_129,1126,2024-12-14 14:56:34.027930,Flash sale! 25% off all combos today,click
+sms_130,1044,2024-06-03 18:22:40.517442,Get 20% off your next meal!,
+sms_131,1157,2024-03-14 19:14:16.944080,🔥 Hot deal: Zinger Burger $7.95,click
+sms_132,1011,2024-01-18 20:28:14.576132,Get 20% off your next meal!,purchase
+sms_133,1236,2024-12-19 17:43:20.175271,Your loyalty reward: Free fries with any order,purchase
+sms_134,1291,2024-05-26 07:38:45.998496,Your loyalty reward: Free fries with any order,purchase
+sms_135,1137,2024-05-22 06:24:22.391327,Your loyalty reward: Free fries with any order,click
+sms_136,1012,2024-07-09 10:31:02.743596,Your loyalty reward: Free fries with any order,
+sms_137,1293,2024-06-02 18:16:25.950776,Get 20% off your next meal!,click
+sms_138,1251,2024-06-22 22:32:29.266104,🔥 Hot deal: Zinger Burger $7.95,click
+sms_139,1173,2024-04-27 12:01:49.565889,Flash sale! 25% off all combos today,purchase
+sms_140,1086,2024-09-20 08:45:26.622591,Flash sale! 25% off all combos today,purchase
+sms_141,1224,2024-04-19 11:56:25.856163,Get 20% off your next meal!,click
+sms_142,1275,2024-01-28 07:51:55.582153,Flash sale! 25% off all combos today,click
+sms_143,1025,2024-09-15 13:04:03.629026,Your loyalty reward: Free fries with any order,click
+sms_144,1116,2024-08-31 20:43:57.695977,Get 20% off your next meal!,purchase
+sms_145,1297,2024-03-17 04:41:31.362922,Flash sale! 25% off all combos today,click
+sms_146,1140,2024-09-24 17:06:50.028512,Your loyalty reward: Free fries with any order,click
+sms_147,1219,2024-08-04 19:18:28.796755,Get 20% off your next meal!,click
+sms_148,1155,2024-01-25 09:17:51.628300,Flash sale! 25% off all combos today,purchase
+sms_149,1222,2024-10-02 15:17:07.435046,Flash sale! 25% off all combos today,purchase
+sms_150,1103,2024-02-21 05:03:23.925874,Flash sale! 25% off all combos today,click
+sms_151,1264,2024-06-24 12:57:55.419454,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_152,1010,2024-02-28 11:48:57.245084,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_153,1296,2024-12-20 19:33:08.274047,Your loyalty reward: Free fries with any order,purchase
+sms_154,1138,2024-12-22 09:44:47.783342,Your loyalty reward: Free fries with any order,
+sms_155,1290,2024-12-23 02:18:59.879929,Get 20% off your next meal!,
+sms_156,1268,2024-05-22 19:14:50.101578,Your loyalty reward: Free fries with any order,click
+sms_157,1076,2024-02-28 04:43:14.786481,Flash sale! 25% off all combos today,click
+sms_158,1223,2024-06-01 22:31:16.611431,Get 20% off your next meal!,click
+sms_159,1105,2024-08-03 20:48:27.750980,Flash sale! 25% off all combos today,
+sms_160,1147,2024-03-31 17:30:07.651503,Flash sale! 25% off all combos today,purchase
+sms_161,1121,2024-05-07 21:34:05.644262,Get 20% off your next meal!,click
+sms_162,1077,2024-03-23 14:25:56.601307,🔥 Hot deal: Zinger Burger $7.95,click
+sms_163,1159,2024-12-12 09:40:43.506244,Your loyalty reward: Free fries with any order,purchase
+sms_164,1217,2024-02-21 06:15:26.453756,Get 20% off your next meal!,purchase
+sms_165,1104,2024-05-26 12:37:08.615113,🔥 Hot deal: Zinger Burger $7.95,click
+sms_166,1015,2024-09-21 23:34:32.518427,Flash sale! 25% off all combos today,click
+sms_167,1282,2024-08-01 20:44:39.922068,Get 20% off your next meal!,click
+sms_168,1249,2024-09-02 09:29:58.995625,Get 20% off your next meal!,
+sms_169,1043,2024-03-16 03:04:49.299310,Flash sale! 25% off all combos today,click
+sms_170,1033,2024-02-21 23:29:52.424605,Your loyalty reward: Free fries with any order,
+sms_171,1187,2024-04-10 13:07:11.372131,Get 20% off your next meal!,purchase
+sms_172,1204,2024-04-29 12:37:56.444176,🔥 Hot deal: Zinger Burger $7.95,
+sms_173,1121,2024-08-20 09:59:16.366990,Get 20% off your next meal!,click
+sms_174,1268,2024-07-09 00:38:01.192100,Flash sale! 25% off all combos today,purchase
+sms_175,1255,2024-07-10 08:21:02.803393,🔥 Hot deal: Zinger Burger $7.95,
+sms_176,1063,2024-10-08 15:43:27.645591,Flash sale! 25% off all combos today,
+sms_177,1169,2024-08-06 10:23:28.803219,Your loyalty reward: Free fries with any order,
+sms_178,1121,2024-03-25 17:54:25.503680,🔥 Hot deal: Zinger Burger $7.95,
+sms_179,1074,2024-06-08 23:15:45.372078,🔥 Hot deal: Zinger Burger $7.95,click
+sms_180,1141,2024-10-27 02:49:32.259820,Flash sale! 25% off all combos today,click
+sms_181,1029,2024-07-16 13:25:58.979807,Flash sale! 25% off all combos today,purchase
+sms_182,1058,2024-08-10 15:54:45.788555,Your loyalty reward: Free fries with any order,click
+sms_183,1244,2024-02-26 02:12:25.485898,Flash sale! 25% off all combos today,purchase
+sms_184,1075,2024-11-17 06:47:14.892582,Flash sale! 25% off all combos today,click
+sms_185,1158,2024-10-02 07:13:56.121799,Get 20% off your next meal!,click
+sms_186,1028,2024-09-19 19:15:35.032398,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_187,1130,2024-11-15 11:03:46.022448,Flash sale! 25% off all combos today,purchase
+sms_188,1186,2024-12-12 13:30:50.716671,Get 20% off your next meal!,
+sms_189,1274,2024-01-15 22:54:41.391923,Your loyalty reward: Free fries with any order,
+sms_190,1199,2024-11-01 20:40:56.730889,Your loyalty reward: Free fries with any order,click
+sms_191,1131,2024-04-03 05:45:46.034122,🔥 Hot deal: Zinger Burger $7.95,click
+sms_192,1153,2024-08-16 19:37:45.952673,🔥 Hot deal: Zinger Burger $7.95,click
+sms_193,1225,2024-06-04 10:58:35.864371,Your loyalty reward: Free fries with any order,purchase
+sms_194,1018,2024-03-02 11:40:28.718695,Get 20% off your next meal!,click
+sms_195,1252,2024-09-16 01:30:12.522080,Your loyalty reward: Free fries with any order,purchase
+sms_196,1171,2024-11-11 21:50:01.657733,Get 20% off your next meal!,
+sms_197,1083,2024-06-26 20:47:02.476211,Get 20% off your next meal!,purchase
+sms_198,1181,2024-04-16 06:05:48.021120,Flash sale! 25% off all combos today,click
+sms_199,1233,2024-07-09 20:04:20.434522,Get 20% off your next meal!,purchase
+sms_200,1095,2024-02-02 07:53:56.759458,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_201,1002,2024-09-24 02:12:41.499660,Flash sale! 25% off all combos today,click
+sms_202,1161,2024-12-16 07:16:25.200897,Get 20% off your next meal!,purchase
+sms_203,1081,2024-11-11 18:08:42.706531,🔥 Hot deal: Zinger Burger $7.95,click
+sms_204,1211,2024-03-29 01:43:23.272451,Flash sale! 25% off all combos today,
+sms_205,1232,2024-11-06 05:41:49.276931,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_206,1134,2024-06-29 12:05:54.895777,Flash sale! 25% off all combos today,click
+sms_207,1145,2024-09-13 02:00:27.524561,Your loyalty reward: Free fries with any order,click
+sms_208,1189,2024-06-06 20:30:04.556694,Your loyalty reward: Free fries with any order,click
+sms_209,1293,2024-01-21 16:16:33.898489,Get 20% off your next meal!,click
+sms_210,1286,2024-02-08 09:27:54.907856,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_211,1046,2024-10-08 00:43:24.010353,🔥 Hot deal: Zinger Burger $7.95,
+sms_212,1135,2024-11-03 10:46:01.196817,🔥 Hot deal: Zinger Burger $7.95,
+sms_213,1026,2024-09-24 08:11:50.917584,Your loyalty reward: Free fries with any order,click
+sms_214,1134,2024-11-26 05:26:48.089571,Flash sale! 25% off all combos today,click
+sms_215,1088,2024-08-21 16:43:30.406938,Get 20% off your next meal!,
+sms_216,1008,2024-04-30 00:32:52.523227,Your loyalty reward: Free fries with any order,
+sms_217,1233,2024-08-31 10:43:53.492320,Your loyalty reward: Free fries with any order,
+sms_218,1061,2024-04-01 16:56:30.588243,🔥 Hot deal: Zinger Burger $7.95,click
+sms_219,1098,2024-05-10 04:21:10.458767,Flash sale! 25% off all combos today,
+sms_220,1148,2024-01-05 17:13:57.801448,Your loyalty reward: Free fries with any order,
+sms_221,1067,2024-09-17 06:43:03.435394,🔥 Hot deal: Zinger Burger $7.95,click
+sms_222,1111,2024-06-26 05:24:25.658313,Flash sale! 25% off all combos today,
+sms_223,1097,2024-08-01 19:28:07.963700,Your loyalty reward: Free fries with any order,click
+sms_224,1075,2024-03-21 19:21:36.250084,Flash sale! 25% off all combos today,click
+sms_225,1121,2024-06-07 07:47:57.156228,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_226,1190,2024-04-07 00:00:23.317160,Your loyalty reward: Free fries with any order,purchase
+sms_227,1044,2024-12-30 00:22:12.838821,🔥 Hot deal: Zinger Burger $7.95,click
+sms_228,1166,2024-10-28 14:02:41.386980,Your loyalty reward: Free fries with any order,
+sms_229,1109,2024-06-27 01:40:14.937816,Your loyalty reward: Free fries with any order,
+sms_230,1132,2024-08-09 10:10:18.617814,Get 20% off your next meal!,click
+sms_231,1027,2024-07-25 10:49:54.919723,🔥 Hot deal: Zinger Burger $7.95,click
+sms_232,1242,2024-08-09 10:03:35.349041,Get 20% off your next meal!,
+sms_233,1003,2024-11-13 16:38:48.215176,Your loyalty reward: Free fries with any order,click
+sms_234,1155,2024-08-31 15:47:58.616867,Flash sale! 25% off all combos today,
+sms_235,1068,2024-01-16 08:48:24.428062,Get 20% off your next meal!,
+sms_236,1298,2024-02-09 08:18:27.612296,🔥 Hot deal: Zinger Burger $7.95,click
+sms_237,1258,2024-11-01 22:40:53.344057,Flash sale! 25% off all combos today,purchase
+sms_238,1240,2024-08-22 13:51:26.349401,Flash sale! 25% off all combos today,click
+sms_239,1272,2024-02-05 23:31:55.720005,Flash sale! 25% off all combos today,click
+sms_240,1060,2024-02-04 15:26:34.201534,🔥 Hot deal: Zinger Burger $7.95,click
+sms_241,1256,2024-12-18 20:33:04.727085,Flash sale! 25% off all combos today,
+sms_242,1185,2024-03-28 02:15:41.069119,Flash sale! 25% off all combos today,
+sms_243,1135,2024-07-30 17:52:09.241099,Flash sale! 25% off all combos today,purchase
+sms_244,1265,2024-09-15 21:30:51.724502,🔥 Hot deal: Zinger Burger $7.95,click
+sms_245,1162,2024-08-08 09:20:18.955186,Your loyalty reward: Free fries with any order,
+sms_246,1078,2024-10-24 13:53:01.712541,Your loyalty reward: Free fries with any order,purchase
+sms_247,1028,2024-09-19 04:12:41.931471,Get 20% off your next meal!,click
+sms_248,1118,2024-01-15 13:13:00.201237,Your loyalty reward: Free fries with any order,click
+sms_249,1134,2024-08-24 04:29:42.114388,Your loyalty reward: Free fries with any order,click
+sms_250,1224,2024-06-09 16:32:48.948955,Your loyalty reward: Free fries with any order,click
+sms_251,1021,2024-06-17 04:06:30.289696,Your loyalty reward: Free fries with any order,click
+sms_252,1235,2024-11-11 03:28:57.701174,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_253,1064,2024-01-14 14:32:23.433920,🔥 Hot deal: Zinger Burger $7.95,click
+sms_254,1146,2024-05-25 12:32:54.267499,🔥 Hot deal: Zinger Burger $7.95,click
+sms_255,1261,2024-10-20 21:43:56.643603,🔥 Hot deal: Zinger Burger $7.95,
+sms_256,1299,2024-09-28 16:49:27.728342,Get 20% off your next meal!,
+sms_257,1270,2024-06-06 14:32:41.322562,🔥 Hot deal: Zinger Burger $7.95,
+sms_258,1214,2024-11-27 10:47:32.135341,🔥 Hot deal: Zinger Burger $7.95,
+sms_259,1256,2024-03-19 20:30:22.780707,Flash sale! 25% off all combos today,purchase
+sms_260,1014,2024-03-06 23:15:43.770312,Get 20% off your next meal!,click
+sms_261,1202,2024-08-18 03:21:58.918951,Get 20% off your next meal!,click
+sms_262,1166,2024-04-30 01:42:33.352945,Get 20% off your next meal!,click
+sms_263,1236,2024-04-16 16:20:42.545800,Your loyalty reward: Free fries with any order,
+sms_264,1233,2024-05-30 10:22:50.485012,Flash sale! 25% off all combos today,purchase
+sms_265,1003,2024-01-11 08:33:40.770976,Get 20% off your next meal!,click
+sms_266,1232,2024-06-15 16:01:08.387774,🔥 Hot deal: Zinger Burger $7.95,click
+sms_267,1109,2024-11-21 04:40:30.378255,Flash sale! 25% off all combos today,
+sms_268,1166,2024-05-10 21:14:20.578204,Get 20% off your next meal!,
+sms_269,1281,2024-09-06 07:10:56.917777,Your loyalty reward: Free fries with any order,
+sms_270,1048,2024-05-08 14:50:06.803528,🔥 Hot deal: Zinger Burger $7.95,click
+sms_271,1123,2024-12-18 10:33:21.895522,Your loyalty reward: Free fries with any order,
+sms_272,1046,2024-04-10 23:18:01.769309,🔥 Hot deal: Zinger Burger $7.95,click
+sms_273,1084,2024-10-13 01:17:52.318698,Your loyalty reward: Free fries with any order,click
+sms_274,1146,2024-04-28 10:43:43.145643,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_275,1062,2024-09-12 04:09:17.248475,Your loyalty reward: Free fries with any order,click
+sms_276,1159,2024-08-19 16:54:43.891406,🔥 Hot deal: Zinger Burger $7.95,
+sms_277,1184,2024-10-07 13:02:00.879873,Flash sale! 25% off all combos today,purchase
+sms_278,1263,2024-02-28 14:47:12.797514,Your loyalty reward: Free fries with any order,click
+sms_279,1199,2024-07-22 20:15:54.800327,Your loyalty reward: Free fries with any order,purchase
+sms_280,1047,2024-11-11 04:06:36.861849,Flash sale! 25% off all combos today,
+sms_281,1096,2024-08-24 14:59:36.033596,Your loyalty reward: Free fries with any order,click
+sms_282,1048,2024-09-27 08:34:25.639210,Flash sale! 25% off all combos today,click
+sms_283,1238,2024-10-01 23:04:32.849890,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_284,1254,2024-10-12 01:16:53.947307,Get 20% off your next meal!,purchase
+sms_285,1149,2024-03-03 19:13:41.558039,Get 20% off your next meal!,purchase
+sms_286,1245,2024-07-01 10:34:00.916449,🔥 Hot deal: Zinger Burger $7.95,click
+sms_287,1154,2024-02-02 10:29:47.131721,Your loyalty reward: Free fries with any order,
+sms_288,1152,2024-05-08 09:48:33.038627,Get 20% off your next meal!,purchase
+sms_289,1024,2024-07-15 10:56:11.654995,Your loyalty reward: Free fries with any order,purchase
+sms_290,1212,2024-10-20 21:09:49.472868,Flash sale! 25% off all combos today,click
+sms_291,1182,2024-12-18 13:18:56.768072,Get 20% off your next meal!,click
+sms_292,1258,2024-04-25 12:50:20.809023,Your loyalty reward: Free fries with any order,click
+sms_293,1092,2024-04-21 15:06:57.789871,Your loyalty reward: Free fries with any order,
+sms_294,1024,2024-11-29 16:08:26.547516,Flash sale! 25% off all combos today,click
+sms_295,1161,2024-02-03 00:11:18.838820,Your loyalty reward: Free fries with any order,purchase
+sms_296,1231,2024-05-28 05:07:54.202892,Flash sale! 25% off all combos today,purchase
+sms_297,1175,2024-08-14 22:57:56.159712,🔥 Hot deal: Zinger Burger $7.95,
+sms_298,1109,2024-08-21 09:48:03.734725,Flash sale! 25% off all combos today,click
+sms_299,1055,2024-10-03 03:30:17.392313,Get 20% off your next meal!,click
+sms_300,1003,2024-03-14 18:49:34.568687,Get 20% off your next meal!,click
+sms_301,1088,2024-11-08 10:20:59.080753,Your loyalty reward: Free fries with any order,purchase
+sms_302,1208,2024-06-26 04:27:35.687263,Your loyalty reward: Free fries with any order,
+sms_303,1156,2024-05-03 00:07:51.348980,Flash sale! 25% off all combos today,purchase
+sms_304,1203,2024-06-08 18:51:26.315320,Get 20% off your next meal!,
+sms_305,1065,2024-05-11 22:25:04.014475,🔥 Hot deal: Zinger Burger $7.95,click
+sms_306,1058,2024-02-28 02:44:39.050755,🔥 Hot deal: Zinger Burger $7.95,
+sms_307,1014,2024-03-02 12:26:18.108234,🔥 Hot deal: Zinger Burger $7.95,click
+sms_308,1124,2024-01-06 19:31:24.294334,🔥 Hot deal: Zinger Burger $7.95,click
+sms_309,1045,2024-03-10 06:33:29.682682,Your loyalty reward: Free fries with any order,click
+sms_310,1076,2024-04-23 08:13:17.913230,Get 20% off your next meal!,purchase
+sms_311,1060,2024-07-03 17:36:17.576870,🔥 Hot deal: Zinger Burger $7.95,click
+sms_312,1228,2024-08-22 10:36:56.893544,Your loyalty reward: Free fries with any order,
+sms_313,1011,2024-04-18 02:44:39.675864,🔥 Hot deal: Zinger Burger $7.95,
+sms_314,1104,2024-07-23 08:54:36.893461,Your loyalty reward: Free fries with any order,click
+sms_315,1027,2024-03-05 22:28:29.941030,Get 20% off your next meal!,click
+sms_316,1222,2024-08-13 17:48:20.807917,Your loyalty reward: Free fries with any order,
+sms_317,1297,2024-01-28 17:11:37.208581,Flash sale! 25% off all combos today,purchase
+sms_318,1019,2024-02-04 01:51:56.797073,Your loyalty reward: Free fries with any order,purchase
+sms_319,1263,2024-09-16 18:11:25.344267,Your loyalty reward: Free fries with any order,purchase
+sms_320,1119,2024-11-29 20:44:54.161634,Get 20% off your next meal!,
+sms_321,1217,2024-08-30 01:32:45.566556,Get 20% off your next meal!,purchase
+sms_322,1138,2024-11-07 01:20:57.033003,Your loyalty reward: Free fries with any order,
+sms_323,1243,2024-02-23 04:54:19.042289,Flash sale! 25% off all combos today,click
+sms_324,1230,2024-05-04 03:50:10.331035,Get 20% off your next meal!,purchase
+sms_325,1083,2024-05-09 03:17:05.810934,🔥 Hot deal: Zinger Burger $7.95,click
+sms_326,1241,2024-02-18 13:21:46.111073,🔥 Hot deal: Zinger Burger $7.95,click
+sms_327,1260,2024-05-20 14:42:13.707863,Flash sale! 25% off all combos today,click
+sms_328,1240,2024-11-04 10:16:59.293049,Flash sale! 25% off all combos today,click
+sms_329,1200,2024-09-25 17:50:00.337878,Flash sale! 25% off all combos today,
+sms_330,1242,2024-11-15 21:49:43.068057,🔥 Hot deal: Zinger Burger $7.95,
+sms_331,1107,2024-10-18 10:44:53.390143,Get 20% off your next meal!,click
+sms_332,1248,2024-08-11 21:33:34.027033,🔥 Hot deal: Zinger Burger $7.95,click
+sms_333,1081,2024-12-20 07:43:42.946577,Get 20% off your next meal!,purchase
+sms_334,1213,2024-04-28 04:48:21.455652,Your loyalty reward: Free fries with any order,
+sms_335,1156,2024-03-23 01:27:56.675801,Get 20% off your next meal!,click
+sms_336,1010,2024-10-28 12:56:02.890072,Flash sale! 25% off all combos today,click
+sms_337,1183,2024-03-30 18:06:55.706144,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_338,1258,2024-02-26 13:54:12.608428,Get 20% off your next meal!,click
+sms_339,1173,2024-12-28 07:51:10.729093,🔥 Hot deal: Zinger Burger $7.95,click
+sms_340,1062,2024-01-10 14:54:23.392525,Your loyalty reward: Free fries with any order,purchase
+sms_341,1133,2024-03-22 22:20:41.848055,Flash sale! 25% off all combos today,
+sms_342,1024,2024-09-10 16:53:34.591814,Flash sale! 25% off all combos today,
+sms_343,1078,2024-03-20 22:13:20.594471,Get 20% off your next meal!,
+sms_344,1026,2024-11-15 10:11:27.395730,Your loyalty reward: Free fries with any order,
+sms_345,1235,2024-06-09 17:31:03.718438,Get 20% off your next meal!,
+sms_346,1055,2024-10-23 04:57:42.621006,Get 20% off your next meal!,
+sms_347,1288,2024-02-23 01:29:59.525270,Get 20% off your next meal!,click
+sms_348,1086,2024-04-18 07:54:28.300187,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_349,1186,2024-12-18 01:48:45.458282,Flash sale! 25% off all combos today,click
+sms_350,1227,2024-11-08 23:58:28.448349,Your loyalty reward: Free fries with any order,
+sms_351,1051,2024-06-25 09:28:26.438442,Flash sale! 25% off all combos today,click
+sms_352,1172,2024-06-09 05:12:03.842148,Get 20% off your next meal!,
+sms_353,1104,2024-07-22 01:23:01.558784,Your loyalty reward: Free fries with any order,click
+sms_354,1004,2024-12-30 09:44:38.195798,Your loyalty reward: Free fries with any order,click
+sms_355,1175,2024-03-11 04:00:52.534281,🔥 Hot deal: Zinger Burger $7.95,click
+sms_356,1044,2024-03-08 21:52:06.453521,Your loyalty reward: Free fries with any order,click
+sms_357,1185,2024-07-08 06:41:07.310231,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_358,1078,2024-05-25 20:38:36.499867,Your loyalty reward: Free fries with any order,
+sms_359,1117,2024-07-29 01:00:07.672624,Your loyalty reward: Free fries with any order,click
+sms_360,1212,2024-11-25 08:31:19.130562,Your loyalty reward: Free fries with any order,
+sms_361,1265,2024-05-21 07:01:45.251328,Flash sale! 25% off all combos today,
+sms_362,1016,2024-04-05 10:40:20.541048,Get 20% off your next meal!,click
+sms_363,1265,2024-10-17 19:56:40.522012,Get 20% off your next meal!,
+sms_364,1174,2024-05-12 20:22:03.931235,🔥 Hot deal: Zinger Burger $7.95,click
+sms_365,1223,2024-10-19 15:06:49.769782,Get 20% off your next meal!,click
+sms_366,1078,2024-06-06 10:19:00.445747,Get 20% off your next meal!,
+sms_367,1267,2024-05-13 01:08:50.185295,Your loyalty reward: Free fries with any order,
+sms_368,1206,2024-12-03 19:25:51.898011,Flash sale! 25% off all combos today,
+sms_369,1161,2024-03-26 16:01:22.366255,Get 20% off your next meal!,
+sms_370,1144,2024-07-16 05:38:00.283856,🔥 Hot deal: Zinger Burger $7.95,
+sms_371,1207,2024-01-29 02:52:27.583031,🔥 Hot deal: Zinger Burger $7.95,click
+sms_372,1279,2024-09-10 00:25:25.614796,Your loyalty reward: Free fries with any order,purchase
+sms_373,1177,2024-04-27 09:45:50.227612,Your loyalty reward: Free fries with any order,
+sms_374,1102,2024-10-29 00:26:36.694769,Get 20% off your next meal!,
+sms_375,1019,2024-09-13 09:19:44.398559,Your loyalty reward: Free fries with any order,purchase
+sms_376,1065,2024-10-17 09:04:48.019984,Flash sale! 25% off all combos today,purchase
+sms_377,1110,2024-07-30 07:40:34.234499,Flash sale! 25% off all combos today,click
+sms_378,1267,2024-02-05 06:24:12.751609,🔥 Hot deal: Zinger Burger $7.95,click
+sms_379,1012,2024-11-30 21:07:12.057034,Flash sale! 25% off all combos today,click
+sms_380,1124,2024-12-25 17:01:01.120605,Flash sale! 25% off all combos today,
+sms_381,1217,2024-09-15 13:10:49.153790,Get 20% off your next meal!,
+sms_382,1031,2024-07-14 09:45:10.246525,Flash sale! 25% off all combos today,
+sms_383,1260,2024-02-08 06:06:53.145148,Get 20% off your next meal!,click
+sms_384,1064,2024-10-28 14:19:59.892314,Get 20% off your next meal!,click
+sms_385,1233,2024-03-24 03:44:31.070019,🔥 Hot deal: Zinger Burger $7.95,click
+sms_386,1298,2024-05-07 03:28:58.196912,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_387,1180,2024-09-13 06:47:08.511981,🔥 Hot deal: Zinger Burger $7.95,click
+sms_388,1194,2024-12-22 10:04:43.644185,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_389,1054,2024-10-26 16:38:21.079272,🔥 Hot deal: Zinger Burger $7.95,click
+sms_390,1185,2024-03-22 17:55:22.414432,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_391,1218,2024-04-08 05:36:32.100080,Get 20% off your next meal!,
+sms_392,1048,2024-11-01 08:44:00.485699,🔥 Hot deal: Zinger Burger $7.95,click
+sms_393,1244,2024-06-16 23:41:33.039592,Get 20% off your next meal!,click
+sms_394,1190,2024-06-08 19:44:58.380452,Your loyalty reward: Free fries with any order,purchase
+sms_395,1287,2024-08-03 17:42:40.529127,Your loyalty reward: Free fries with any order,purchase
+sms_396,1136,2024-01-24 14:24:07.191821,Your loyalty reward: Free fries with any order,purchase
+sms_397,1226,2024-12-29 11:06:29.221706,Your loyalty reward: Free fries with any order,purchase
+sms_398,1214,2024-01-09 01:43:44.397788,🔥 Hot deal: Zinger Burger $7.95,
+sms_399,1259,2024-06-12 16:34:55.428393,Your loyalty reward: Free fries with any order,click
+sms_400,1067,2024-08-25 08:25:53.457573,Get 20% off your next meal!,
+sms_401,1109,2024-11-22 23:34:21.672154,Get 20% off your next meal!,purchase
+sms_402,1081,2024-06-22 23:14:51.643523,Flash sale! 25% off all combos today,
+sms_403,1061,2024-09-14 19:16:01.070880,Your loyalty reward: Free fries with any order,purchase
+sms_404,1057,2024-01-24 06:41:06.219048,Flash sale! 25% off all combos today,click
+sms_405,1021,2024-05-09 08:39:05.443216,Get 20% off your next meal!,purchase
+sms_406,1191,2024-12-14 11:28:19.270426,Flash sale! 25% off all combos today,click
+sms_407,1156,2024-04-10 18:33:06.233900,Get 20% off your next meal!,click
+sms_408,1074,2024-04-01 23:37:32.753094,Your loyalty reward: Free fries with any order,click
+sms_409,1025,2024-11-23 05:35:36.725785,Flash sale! 25% off all combos today,
+sms_410,1146,2024-01-11 01:34:27.432848,Your loyalty reward: Free fries with any order,click
+sms_411,1002,2024-08-06 04:11:21.825350,Flash sale! 25% off all combos today,click
+sms_412,1035,2024-06-06 06:04:15.808093,Your loyalty reward: Free fries with any order,
+sms_413,1247,2024-10-05 23:50:20.814795,Your loyalty reward: Free fries with any order,purchase
+sms_414,1173,2024-02-18 16:12:19.639928,Your loyalty reward: Free fries with any order,
+sms_415,1068,2024-05-24 15:06:54.411946,Your loyalty reward: Free fries with any order,
+sms_416,1231,2024-08-29 13:22:30.895227,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_417,1167,2024-04-23 02:04:09.884364,Your loyalty reward: Free fries with any order,click
+sms_418,1199,2024-09-11 11:31:27.571713,Your loyalty reward: Free fries with any order,click
+sms_419,1174,2024-04-21 04:49:51.434226,Your loyalty reward: Free fries with any order,purchase
+sms_420,1143,2024-03-25 21:15:49.317883,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_421,1013,2024-10-18 10:07:37.868139,Flash sale! 25% off all combos today,purchase
+sms_422,1288,2024-07-04 09:41:06.746556,Get 20% off your next meal!,purchase
+sms_423,1099,2024-05-28 14:33:50.095754,Get 20% off your next meal!,
+sms_424,1292,2024-10-06 16:47:24.688413,Your loyalty reward: Free fries with any order,purchase
+sms_425,1258,2024-12-23 18:21:50.909281,Get 20% off your next meal!,
+sms_426,1273,2024-08-02 05:00:09.923815,Get 20% off your next meal!,click
+sms_427,1141,2024-11-10 21:33:01.693358,🔥 Hot deal: Zinger Burger $7.95,
+sms_428,1297,2024-12-20 08:59:00.440477,Flash sale! 25% off all combos today,click
+sms_429,1206,2024-01-20 08:01:30.975329,Your loyalty reward: Free fries with any order,purchase
+sms_430,1012,2024-10-02 09:07:29.875844,🔥 Hot deal: Zinger Burger $7.95,click
+sms_431,1213,2024-08-02 10:02:29.846446,Flash sale! 25% off all combos today,click
+sms_432,1196,2024-10-09 17:40:45.341034,Get 20% off your next meal!,click
+sms_433,1051,2024-01-26 22:04:38.443372,Flash sale! 25% off all combos today,purchase
+sms_434,1074,2024-01-24 05:23:15.853350,Get 20% off your next meal!,click
+sms_435,1079,2024-05-31 00:06:44.020236,Your loyalty reward: Free fries with any order,click
+sms_436,1087,2024-02-28 20:10:30.872758,Flash sale! 25% off all combos today,click
+sms_437,1093,2024-03-12 00:51:43.666327,Get 20% off your next meal!,click
+sms_438,1153,2024-12-23 14:53:23.654409,Flash sale! 25% off all combos today,click
+sms_439,1073,2024-10-09 09:54:41.815533,Flash sale! 25% off all combos today,click
+sms_440,1133,2024-12-27 04:48:36.050086,Get 20% off your next meal!,click
+sms_441,1027,2024-11-01 01:04:38.120925,🔥 Hot deal: Zinger Burger $7.95,click
+sms_442,1253,2024-01-11 18:18:39.537542,Your loyalty reward: Free fries with any order,purchase
+sms_443,1059,2024-12-05 00:31:02.390971,Flash sale! 25% off all combos today,click
+sms_444,1238,2024-09-22 23:07:26.250455,Get 20% off your next meal!,purchase
+sms_445,1248,2024-05-01 02:28:52.991675,🔥 Hot deal: Zinger Burger $7.95,click
+sms_446,1010,2024-02-04 08:51:14.796874,Get 20% off your next meal!,click
+sms_447,1127,2024-05-27 07:08:39.491000,🔥 Hot deal: Zinger Burger $7.95,
+sms_448,1156,2024-09-12 20:08:04.509771,Your loyalty reward: Free fries with any order,purchase
+sms_449,1043,2024-09-07 03:41:34.052323,🔥 Hot deal: Zinger Burger $7.95,
+sms_450,1073,2024-10-20 19:02:46.280929,🔥 Hot deal: Zinger Burger $7.95,click
+sms_451,1126,2024-05-19 04:06:23.805351,Your loyalty reward: Free fries with any order,purchase
+sms_452,1285,2024-06-22 03:48:36.880131,Get 20% off your next meal!,purchase
+sms_453,1238,2024-11-05 06:02:46.199092,Flash sale! 25% off all combos today,
+sms_454,1086,2024-03-07 18:59:19.963625,Your loyalty reward: Free fries with any order,click
+sms_455,1140,2024-04-23 14:04:17.618214,Your loyalty reward: Free fries with any order,purchase
+sms_456,1180,2024-03-05 18:07:11.737043,🔥 Hot deal: Zinger Burger $7.95,
+sms_457,1300,2024-06-06 01:57:41.027793,Flash sale! 25% off all combos today,
+sms_458,1024,2024-04-01 23:38:37.732247,Get 20% off your next meal!,click
+sms_459,1154,2024-02-03 02:50:02.896736,Get 20% off your next meal!,click
+sms_460,1072,2024-04-05 02:01:43.576733,Flash sale! 25% off all combos today,
+sms_461,1222,2024-03-14 05:19:11.624931,Flash sale! 25% off all combos today,click
+sms_462,1176,2024-05-08 04:31:04.795791,Your loyalty reward: Free fries with any order,purchase
+sms_463,1140,2024-08-24 05:41:36.206219,Flash sale! 25% off all combos today,click
+sms_464,1175,2024-01-30 18:32:21.065954,Flash sale! 25% off all combos today,click
+sms_465,1009,2024-06-13 21:07:58.211311,🔥 Hot deal: Zinger Burger $7.95,
+sms_466,1002,2024-02-04 07:41:03.482516,Get 20% off your next meal!,purchase
+sms_467,1005,2024-04-04 02:02:46.175581,Your loyalty reward: Free fries with any order,purchase
+sms_468,1285,2024-11-16 22:40:44.596784,Your loyalty reward: Free fries with any order,
+sms_469,1202,2024-01-23 05:29:30.441907,Get 20% off your next meal!,purchase
+sms_470,1276,2024-07-22 08:26:40.754092,Your loyalty reward: Free fries with any order,click
+sms_471,1064,2024-09-06 04:32:25.212778,Your loyalty reward: Free fries with any order,click
+sms_472,1184,2024-02-04 20:29:42.818954,Get 20% off your next meal!,click
+sms_473,1064,2024-01-01 15:08:42.574813,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_474,1228,2024-12-25 13:43:39.300568,Get 20% off your next meal!,click
+sms_475,1144,2024-01-05 14:11:14.944661,Flash sale! 25% off all combos today,purchase
+sms_476,1099,2024-04-29 07:17:26.342248,Flash sale! 25% off all combos today,click
+sms_477,1114,2024-04-21 18:52:17.927759,Your loyalty reward: Free fries with any order,click
+sms_478,1186,2024-10-19 00:20:03.826504,Your loyalty reward: Free fries with any order,click
+sms_479,1108,2024-07-26 08:22:08.502606,Your loyalty reward: Free fries with any order,click
+sms_480,1057,2024-05-16 19:33:48.699088,Your loyalty reward: Free fries with any order,
+sms_481,1088,2024-01-26 07:50:58.794273,🔥 Hot deal: Zinger Burger $7.95,purchase
+sms_482,1034,2024-03-03 22:09:44.333479,Get 20% off your next meal!,purchase
+sms_483,1066,2024-08-20 07:34:48.755219,🔥 Hot deal: Zinger Burger $7.95,click
+sms_484,1268,2024-06-30 20:14:37.984655,Flash sale! 25% off all combos today,
+sms_485,1099,2024-07-14 08:28:28.503010,Get 20% off your next meal!,
+sms_486,1273,2024-12-22 03:47:00.617662,Your loyalty reward: Free fries with any order,purchase
+sms_487,1002,2024-02-05 09:25:12.881959,Get 20% off your next meal!,
+sms_488,1166,2024-09-06 08:39:58.666330,Your loyalty reward: Free fries with any order,click
+sms_489,1141,2024-02-26 10:55:09.917312,Your loyalty reward: Free fries with any order,click
+sms_490,1254,2024-05-16 13:42:51.616498,Get 20% off your next meal!,click
+sms_491,1115,2024-03-05 13:53:30.503795,Your loyalty reward: Free fries with any order,click
+sms_492,1273,2024-06-09 20:30:39.067012,Get 20% off your next meal!,click
+sms_493,1201,2024-11-04 18:43:26.377224,Get 20% off your next meal!,click
+sms_494,1293,2024-10-08 18:34:35.122623,🔥 Hot deal: Zinger Burger $7.95,
+sms_495,1217,2024-07-04 04:11:58.749187,🔥 Hot deal: Zinger Burger $7.95,
+sms_496,1101,2024-10-24 05:48:23.445940,Flash sale! 25% off all combos today,click
+sms_497,1033,2024-06-11 11:07:56.911617,Get 20% off your next meal!,purchase
+sms_498,1015,2024-08-15 01:26:37.305563,Get 20% off your next meal!,purchase
+sms_499,1172,2024-12-07 09:10:01.472639,🔥 Hot deal: Zinger Burger $7.95,
+sms_500,1056,2024-11-20 04:55:32.984600,Flash sale! 25% off all combos today,purchase
